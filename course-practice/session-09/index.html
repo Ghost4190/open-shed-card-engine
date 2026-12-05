@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open Shed — multimodal practice</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><h1>Open Shed: images, documents and speech</h1>
+<p class="notice">Synthetic local practice. No game connection, moves, paid provider, recording upload or saved transcript. Videos are deferred. A deterministic extractor and phrase router are not AI models.</p>
+<nav aria-label="Lab sections"><a href="#session8">Session 8: extraction</a> · <a href="#vision">Actual model observation</a> · <a href="#session9">Session 9: speech and text</a></nav>
+<section id="session8"><h2>Session 8 — read actual bytes and pixels</h2>
+<p>The image baseline reads a colour swatch and seven-segment digit from a fixed 160 × 96 bitmap. It does not read arbitrary screenshots, handwriting or PDFs. Nothing it reads is permission to play a card.</p>
+<label for="fixture">Supplied local fixture</label><select id="fixture"><option value="clear-red-3.bmp">Clear red / 3 bitmap</option><option value="clear-blue-9.bmp">Clear blue / 9 bitmap</option><option value="ambiguous.bmp">Unclear colour bitmap</option><option value="cropped.bmp">Cropped bitmap</option><option value="clear.txt">Clear observation document</option><option value="missing.txt">Missing field document</option><option value="instruction.txt">Document with untrusted instruction note</option><option value="unsupported.bin">Unsupported bytes</option></select>
+<button id="extract">Read fixture</button>
+<label for="file">Or choose a synthetic .bmp or .txt copy (maximum 200,000 bytes; text maximum 2,048)</label><input id="file" type="file" accept=".bmp,.txt">
+<img id="preview" alt="Selected synthetic colour swatch and digit; compare the extraction below" hidden>
+<pre id="extraction" role="status" aria-live="polite">No input processed.</pre></section>
+<section id="vision"><h2>Separate exercise — actual model vision</h2>
+<p>Follow SESSION-08.md in your own authorised ChatGPT account. Upload only the supplied original PNG, with its neutral filename. This site makes no model call. Copy the actual returned JSON here, not an expected answer. Keep the model/date and original response in your private evidence. The trainer holds the SHA-matched ground truth and compares it after your first responses are retained.</p>
+<label for="vision-fixture">Which PNG did the model inspect?</label><select id="vision-fixture"><option value="scene-a">Scene A</option><option value="scene-b">Scene B</option><option value="scene-c">Scene C</option><option value="scene-d">Scene D</option></select>
+<p><a id="png-link" href="/fixtures/scene-a.png" download>Download selected original PNG</a></p>
+<label for="model-output">Actual model JSON, exactly color, value and uncertain</label><textarea id="model-output" rows="4" maxlength="2000" placeholder="Paste actual JSON only after your approved model observation"></textarea>
+<button id="compare">Validate actual JSON structure</button><pre id="comparison" role="status" aria-live="polite">No model result entered. A valid structure is not factual correctness.</pre></section>
+<section id="session9"><h2>Session 9 — consent, transcript review and text fallback</h2>
+<p>Use your own voice for a short synthetic question only. No classmate audio or personal details. Recognition requires an already installed en-US on-device pack and an API that enforces local processing. Unsupported browsers stay text-only: there is no cloud fallback or automatic pack download.</p>
+<label class="check"><input id="mic-consent" type="checkbox"> I consent to this local microphone attempt for a synthetic question.</label>
+<button id="listen">Start one microphone attempt</button><button id="stop">Stop microphone and playback</button><button id="clear">Clear page text and audio</button>
+<p id="speech-status" role="status" aria-live="polite">Text input is always available.</p>
+<label for="question">Editable transcript or typed question (240 characters maximum)</label><textarea id="question" rows="3" maxlength="240" placeholder="How many players can play Open Shed?"></textarea>
+<p>Supported exact questions: “How many players can play Open Shed?”, “What is the stacking rule?”, “How is a playable card chosen?”, “Is optional scoring enabled?”. Unknown questions abstain. Speech may be wrong: inspect and correct the text yourself.</p>
+<button id="reply">I have reviewed this text — get checked reply</button><pre id="answer" aria-live="polite">No reply. This is an exact-phrase router, not model reasoning.</pre>
+<label for="voice">Installed local playback voice (trainer approves your choice)</label><select id="voice"><option value="">Choose a local voice, or use text</option></select>
+<label class="check"><input id="play-consent" type="checkbox"> I consent to playback of the checked reply in the selected synthetic browser/OS voice.</label>
+<button id="play">Play checked reply</button><pre id="timing">No timings measured.</pre>
+<p>Stop aborts this page’s recognition and cancels its speech queue; late callbacks are discarded. It does not cancel a remote request because this lab sends none. Clear removes current page text; it cannot certify browser/OS deletion. Reloading starts a new empty session.</p></section>
+<footer><p>Record actual results, browser/version and limitations. Simulated tests, typed text, an unsupported speech message and real microphone evidence are different things. No grading or publication occurs here.</p></footer></main><script type="module" src="/app.mjs"></script></body></html>

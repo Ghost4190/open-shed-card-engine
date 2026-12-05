@@ -1,0 +1,55 @@
+{
+  "edition": "open-shed-multimodal-v1",
+  "rights": "Original geometric synthetic teaching fixtures; no real game screenshot, people, player data or commercial artwork. PNGs are four-times nearest-neighbour renditions of BMP pixels; no metadata contains extraction answers.",
+  "files": [
+    {
+      "path": "fixtures/ambiguous.bmp",
+      "bytes": 46134,
+      "sha256": "e94e54f4d6b63c5b7942f0aa6da1f91b297dda8bdaa22981b722fcc77f9830d5"
+    },
+    {
+      "path": "fixtures/clear-blue-9.bmp",
+      "bytes": 46134,
+      "sha256": "bd037afac7f20ad0b7a720812f76d91e13930cab73fe5f7b60dac31e15cd06e8"
+    },
+    {
+      "path": "fixtures/clear-red-3.bmp",
+      "bytes": 46134,
+      "sha256": "69bd986556904e245ebe186becbe1931c1c33c409e3c7398dab53e94f8501f79"
+    },
+    {
+      "path": "fixtures/cropped.bmp",
+      "bytes": 28854,
+      "sha256": "9db29336ec06636cb75411b40553d3bcd4dfd26fb0ab99fe247cb61525ae9961"
+    },
+    {
+      "path": "fixtures/scene-a.png",
+      "bytes": 3302,
+      "sha256": "1858cdfc5f985be38387eab3197fb03566995071faa55333bd53c3cfaf569a9d"
+    },
+    {
+      "path": "fixtures/scene-b.png",
+      "bytes": 3556,
+      "sha256": "33b6cecfc9a272e65560ec47b1c167714bf120b67a0ccc4078a8e1a580e26bc9"
+    },
+    {
+      "path": "fixtures/scene-c.png",
+      "bytes": 3164,
+      "sha256": "89dd70d1a4fca9f16d706ab9ba0ddf6ce5f73013996111e60469b79cd7602cc1"
+    },
+    {
+      "path": "fixtures/scene-d.png",
+      "bytes": 2090,
+      "sha256": "27137238d7080745564470ea5fc03f4e00e5fbf14cd518ea8c05e439cc1579af"
+    }
+  ],
+  "visionGroundTruth": "Trainer-only SHA mapping; retain actual model output before comparison.",
+  "limits": {
+    "bmpBytes": 200000,
+    "textBytes": 2048,
+    "layout": [
+      160,
+      96
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "open-shed-multimodal-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.14.0" },
+  "scripts": { "start": "node server.mjs", "test": "node --test test/*.test.mjs", "practice:8": "node --test practice/session-08.test.mjs", "practice:9": "node --test practice/session-09.test.mjs", "check:setup": "node scripts/check-setup.mjs" }
+}
